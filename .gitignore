@@ -16,7 +16,6 @@ __pycache__/
 # Virtual environments
 venv/
 .env
-.env.*
 
 # Backend dependency and packaging
 pip-log.txt
