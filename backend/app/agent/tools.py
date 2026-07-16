@@ -209,7 +209,7 @@ def schedule_followup_tool(
                     "tool": "schedule_followup_tool",
                     "database_operation": "UPDATE",
                     "status": "success",
-                    "message": f"Successfully updated follow-up date to {follow_up_date} for Dr. {doctor_name}.",
+                    "message": f"Successfully updated follow-up date to {follow_up_date} for {doctor_name}.",
                     "data": {
                         "id": existing_followup.id,
                         "doctor_name": existing_followup.doctor_name,
